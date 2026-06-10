@@ -1,0 +1,5 @@
+/home/ssseeerrrjjj/diplom clod/build/CMakeFiles/automata_sim.dir
+/home/ssseeerrrjjj/diplom clod/build/CMakeFiles/edit_cache.dir
+/home/ssseeerrrjjj/diplom clod/build/CMakeFiles/rebuild_cache.dir
+/home/ssseeerrrjjj/diplom clod/build/CMakeFiles/automata_sim_autogen_timestamp_deps.dir
+/home/ssseeerrrjjj/diplom clod/build/CMakeFiles/automata_sim_autogen.dir
